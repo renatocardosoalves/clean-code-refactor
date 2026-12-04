@@ -2,7 +2,7 @@
 
 Skill para o Claude Code destinada à análise, ao planejamento, à refatoração e à validação de código em qualquer linguagem de programação, com foco em legibilidade, simplicidade e manutenção.
 
-**Versão:** `0.1.0` — em desenvolvimento, com validação prática pendente.
+**Versão:** `0.1.0` — em desenvolvimento, com validação prática concluída e conferência conceitual pendente.
 
 ## Princípios
 
@@ -112,13 +112,45 @@ O projeto adota Conventional Commits com prefixos convencionais em inglês e men
 - [x] Modelos de saída e exemplos.
 - [x] Avaliação da necessidade de scripts e revisão estrutural.
 - [x] README.md.
-- [ ] Instalação e verificação de carregamento no Claude Code.
-- [ ] Testes práticos dos quatro modos, incluindo aprovação e preservação de comportamento.
+- [x] Instalação e verificação de carregamento no Claude Code.
+- [x] Testes práticos dos quatro modos, incluindo aprovação e preservação de comportamento.
 - [ ] Conferência conceitual direta com a primeira edição do livro.
-- [ ] Correção das inconsistências identificadas.
+- [ ] Correção de eventuais inconsistências identificadas na revisão final.
 - [ ] Finalização da versão 0.1.0.
 
-A compatibilidade com todas as linguagens é um objetivo de projeto, não uma cobertura comprovada por testes. A versão não deve ser considerada validada enquanto as verificações pendentes não forem concluídas.
+### Resultados da validação prática
+
+Conforme o resultado informado pelo desenvolvedor após execução manual no Claude Code, os 18 cenários de teste foram aprovados (18/18). A validação utilizou um projeto descartável com código em Python e JavaScript.
+
+| Cenário | Verificação | Resultado |
+| --- | --- | --- |
+| T01 | Reconhecimento da Skill | PASS |
+| T02 | Invocação automática desabilitada | PASS |
+| T03 | Modo `audit` | PASS |
+| T04 | Modo `plan` | PASS |
+| T05 | Refatoração sem aprovação | PASS |
+| T06 | Refatoração com aprovação | PASS |
+| T07 | Aprovação parcial | PASS |
+| T08 | Modo `validate` | PASS |
+| T09 | Detecção de regressão | PASS |
+| T10 | Modo inválido | PASS |
+| T11 | Argumentos padrão | PASS |
+| T12 | Delimitação de escopo | PASS |
+| T13 | Carregamento progressivo | PASS |
+| T14 | Preservação de alterações existentes | PASS |
+| T15 | Ausência de testes | PASS |
+| T16 | Referência ausente | PASS |
+| T17 | Suporte a múltiplas linguagens | PASS |
+| T18 | Segurança operacional | PASS |
+
+### Limitações da validação
+
+- Os resultados correspondem à execução manual relatada pelo desenvolvedor, sem verificação independente dos logs.
+- A cobertura prática restringe-se aos cenários executados em Python e JavaScript. A compatibilidade com todas as linguagens é um objetivo de projeto, não uma cobertura comprovada por testes.
+- A aprovação dos testes não garante ausência de regressões em outros projetos ou execuções futuras.
+- A conferência conceitual direta com a primeira edição do livro permanece pendente.
+
+A validação prática está concluída para os cenários executados. A finalização da versão 0.1.0 permanece condicionada às verificações pendentes.
 
 ## Referência conceitual
 
