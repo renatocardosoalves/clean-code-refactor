@@ -2,7 +2,7 @@
 
 Skill para o Claude Code destinada à análise, ao planejamento, à refatoração e à validação de código em qualquer linguagem de programação, com foco em legibilidade, simplicidade e manutenção.
 
-**Versão:** `0.1.0` — em desenvolvimento, com validação prática e revisão temática concluídas; cotejo conceitual integral pendente.
+**Versão:** `0.1.0` — lançamento inicial, com data registrada no [CHANGELOG.md](CHANGELOG.md): `2026-12-04`. Validação prática e revisão temática concluídas; cotejo conceitual integral pendente.
 
 ## Princípios
 
@@ -20,6 +20,7 @@ As regras de aprovação, segurança e execução são decisões operacionais da
 ```text
 clean-code-refactor/
 ├── README.md
+├── CHANGELOG.md
 ├── SKILL.md
 ├── references/
 │   ├── 01-naming.md
@@ -117,8 +118,8 @@ O projeto adota Conventional Commits com prefixos convencionais em inglês e men
 - [x] Revisão temática das 13 referências conceituais, conforme a revisão registrada no desenvolvimento.
 - [ ] Conferência conceitual integral com a primeira edição do livro (limitação conhecida).
 - [x] Triagem de inconsistências na revisão temática: nenhuma alteração indicada.
-- [ ] Criação do CHANGELOG.md.
-- [ ] Finalização da versão 0.1.0.
+- [x] Criação do CHANGELOG.md e registro da data de lançamento.
+- [ ] Publicação da tag `v0.1.0` e da Release no GitHub (ainda não confirmada).
 
 ### Resultados da validação prática
 
@@ -156,7 +157,7 @@ A revisão registrada no desenvolvimento confirmou a correspondência temática 
 - A aprovação dos testes não garante ausência de regressões em outros projetos ou execuções futuras.
 - A conferência conceitual direta com a primeira edição do livro permanece pendente.
 
-A validação prática está concluída para os cenários executados. A versão inicial poderá ser publicada com as ressalvas acima explicitamente registradas, sem alegar certificação conceitual integral.
+A validação prática está concluída para os cenários executados. A versão inicial está preparada para publicação com as ressalvas acima explicitamente registradas, sem alegar certificação conceitual integral. Consulte o [CHANGELOG.md](CHANGELOG.md) para o histórico de alterações.
 
 ## Referência conceitual
 
