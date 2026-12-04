@@ -2,7 +2,7 @@
 
 Skill para o Claude Code destinada à análise, ao planejamento, à refatoração e à validação de código em qualquer linguagem de programação, com foco em legibilidade, simplicidade e manutenção.
 
-**Versão:** `0.1.0` — em desenvolvimento, com validação prática concluída e conferência conceitual pendente.
+**Versão:** `0.1.0` — em desenvolvimento, com validação prática e revisão temática concluídas; cotejo conceitual integral pendente.
 
 ## Princípios
 
@@ -114,8 +114,10 @@ O projeto adota Conventional Commits com prefixos convencionais em inglês e men
 - [x] README.md.
 - [x] Instalação e verificação de carregamento no Claude Code.
 - [x] Testes práticos dos quatro modos, incluindo aprovação e preservação de comportamento.
-- [ ] Conferência conceitual direta com a primeira edição do livro.
-- [ ] Correção de eventuais inconsistências identificadas na revisão final.
+- [x] Revisão temática das 13 referências conceituais, conforme a revisão registrada no desenvolvimento.
+- [ ] Conferência conceitual integral com a primeira edição do livro (limitação conhecida).
+- [x] Triagem de inconsistências na revisão temática: nenhuma alteração indicada.
+- [ ] Criação do CHANGELOG.md.
 - [ ] Finalização da versão 0.1.0.
 
 ### Resultados da validação prática
@@ -143,6 +145,10 @@ Conforme o resultado informado pelo desenvolvedor após execução manual no Cla
 | T17 | Suporte a múltiplas linguagens | PASS |
 | T18 | Segurança operacional | PASS |
 
+### Resultados da revisão temática
+
+A revisão registrada no desenvolvimento confirmou a correspondência temática das 13 referências com os capítulos 2 a 13 e 17 da primeira edição (2008). Nenhuma alteração foi indicada nessa etapa. O catálogo de heurísticas do capítulo 17 não é exaustivo. Essa revisão não equivale a uma conferência integral das regras e exemplos com a obra original.
+
 ### Limitações da validação
 
 - Os resultados correspondem à execução manual relatada pelo desenvolvedor, sem verificação independente dos logs.
@@ -150,7 +156,7 @@ Conforme o resultado informado pelo desenvolvedor após execução manual no Cla
 - A aprovação dos testes não garante ausência de regressões em outros projetos ou execuções futuras.
 - A conferência conceitual direta com a primeira edição do livro permanece pendente.
 
-A validação prática está concluída para os cenários executados. A finalização da versão 0.1.0 permanece condicionada às verificações pendentes.
+A validação prática está concluída para os cenários executados. A versão inicial poderá ser publicada com as ressalvas acima explicitamente registradas, sem alegar certificação conceitual integral.
 
 ## Referência conceitual
 
