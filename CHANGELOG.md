@@ -4,7 +4,7 @@ Todas as alterações relevantes da Skill `clean-code-refactor` serão registrad
 
 O projeto utiliza versionamento semântico e Conventional Commits com mensagens em português.
 
-## [0.1.0] — lançamento inicial em preparação
+## [0.1.0] - 2026-12-04
 
 ### Adicionado
 
